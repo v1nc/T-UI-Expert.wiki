@@ -1,7 +1,6 @@
 # List of possible features or fixes by work :
 (everything would be optional and could be disabled)
 ## small
-    auto-numbering notes
     hot-fix double notification
     hide help and call
     (root) sleep timer
